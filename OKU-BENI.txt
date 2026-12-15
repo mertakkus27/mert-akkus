@@ -1,0 +1,22 @@
+YEDEK PAKETİ - Mert Akkuş Mali Müşavirlik Paneli (son hal)
+
+Bu klasördeki dosyalar GitHub reposunun ana dizinine, AYNI YAPIYLA yüklenir:
+
+  index.html                  -> panelin ana sayfası (v33 JS'e bağlı)
+  index-BZc1oxqy-v33.js       -> panel kodu (menüde "Asistan" butonu yeni sekmede açar; Mizan yüklenince otomatik PDF rapor indirir)
+  index-YeTsUO55.css          -> stiller (Mizan düzeltmesi dahil)
+  asistan/index.html          -> Claude'daki asistana yönlendiren sayfa
+
+YÜKLEME (hepsi silindiyse):
+1) Zip'e sağ tıklayıp "Tümünü ayıkla" yapın.
+2) GitHub'da repo ana sayfası > Add file > Upload files.
+3) index.html, index-BZc1oxqy-v33.js ve index-YeTsUO55.css dosyalarını sürükleyin, Commit changes.
+4) asistan klasörü için: Add file > Create new file, ad kutusuna  asistan/index.html  yazın,
+   ayıkladığınız asistan\index.html dosyasının içeriğini yapıştırın, Commit changes.
+5) 1-2 dakika bekleyin, siteyi Ctrl+F5 ile açın.
+
+NOTLAR:
+- "finans" klasörü bu pakette YOK. Onun ayrı yedeğini saklayın.
+- Klasör adı "asistan" (tek s) olmalı.
+- Claude'daki asistanın kendisi (artifact) bu pakette değil, Claude hesabınızda durur.
+  Bağlantısı asistan/index.html içinde yazılı. Asistanı silerseniz yeni bağlantıyı oraya yazmanız gerekir.
